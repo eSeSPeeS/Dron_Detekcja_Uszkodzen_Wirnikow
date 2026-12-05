@@ -1,0 +1,1 @@
+# Dron_Detekcja_Uszkodzen_Wirnikow
